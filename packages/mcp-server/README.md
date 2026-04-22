@@ -55,6 +55,14 @@ Register the server in your MCP config. From this repo:
 }
 ```
 
+```
+claude mcp add edge-cli \
+      -e 'EDGESCAN_API_TOKEN=<TOKEN>' \
+      -e APP_BASE_URL=<BASE_URL> \
+      -e HTTPS_PROXY=<PROXY> \
+      -- node <DEV_PATH>/edgescan-cli/packages/mcp-server/dist/index.js
+```
+
 Setting `cwd` to the repo root means the CLI child process reads the same
 `.env` you already use interactively.
 
